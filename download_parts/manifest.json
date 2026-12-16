@@ -1,0 +1,130 @@
+{
+  "filename": "DO_WhatsApp_v2.26.39.80.apk",
+  "packageName": "ar.doola.ws",
+  "versionName": "2.26.39.80",
+  "totalBytes": 189136628,
+  "chunkSize": 9500000,
+  "sha256": "9ec48546ef2a5954885d1a68b6763417805d446c3fdd147959cf91899059f30c",
+  "parts": [
+    {
+      "index": 0,
+      "file": "part_00.bin",
+      "size": 9500000,
+      "sha256": "94798bf4af44f8bdbe6c8d66ff6c9f0e5406f0ec9e3d55f6da0699fbf32f4420"
+    },
+    {
+      "index": 1,
+      "file": "part_01.bin",
+      "size": 9500000,
+      "sha256": "6194ded4c4610356e92c51bfbce408bfc46f4dd96c7058bc2383676263413ed9"
+    },
+    {
+      "index": 2,
+      "file": "part_02.bin",
+      "size": 9500000,
+      "sha256": "4d4af5c5ee589b8f35c97d3600d4922a99b221831a628f3ad9fa53fa04733f8f"
+    },
+    {
+      "index": 3,
+      "file": "part_03.bin",
+      "size": 9500000,
+      "sha256": "8b1044a910a0a9bcb5ba5066d7ae8350f430047c30cb454ba1b98809a5ca9e2b"
+    },
+    {
+      "index": 4,
+      "file": "part_04.bin",
+      "size": 9500000,
+      "sha256": "cba488b0ad1c39b8d7f2e9b1a014465f9caf8502798a8a325d69991dc3b846d1"
+    },
+    {
+      "index": 5,
+      "file": "part_05.bin",
+      "size": 9500000,
+      "sha256": "2752c1dd3f78f2f84caf1ef33c1622aad5e1cc182e6b74c21d98054b92e6bd62"
+    },
+    {
+      "index": 6,
+      "file": "part_06.bin",
+      "size": 9500000,
+      "sha256": "9decc4a2a74676296ca5d9479aa72271f299568a13128f67eddf1d8d8fd025ce"
+    },
+    {
+      "index": 7,
+      "file": "part_07.bin",
+      "size": 9500000,
+      "sha256": "27865ed9302ac86575365b557fbcbd9f7fc1a8f8a8e7269f1bf9d74bc9cb3fb9"
+    },
+    {
+      "index": 8,
+      "file": "part_08.bin",
+      "size": 9500000,
+      "sha256": "4360313511f983e53e85aae1487fc63ce7f0595c0426d1da0ba52891a36da2c2"
+    },
+    {
+      "index": 9,
+      "file": "part_09.bin",
+      "size": 9500000,
+      "sha256": "ef2f326183da4d45306b54f813b732f6f9eab72720ce5b6b8af5a89d8017d56d"
+    },
+    {
+      "index": 10,
+      "file": "part_10.bin",
+      "size": 9500000,
+      "sha256": "ddfe2d61274f1e9f8ee747a926ef6199761c0d60ce213d6fb0fd6b3eed0088bb"
+    },
+    {
+      "index": 11,
+      "file": "part_11.bin",
+      "size": 9500000,
+      "sha256": "186d5ec2f07fbc5cf2345c423276a87aef0bf5686b79c41453d83eaa825280de"
+    },
+    {
+      "index": 12,
+      "file": "part_12.bin",
+      "size": 9500000,
+      "sha256": "51053e1ab6c2694b06c620c51a7411fac19bafa950b5ca44b2442b238ac66eda"
+    },
+    {
+      "index": 13,
+      "file": "part_13.bin",
+      "size": 9500000,
+      "sha256": "38001beccb7c34852f421bfed04b5ca14e86a6713a5b32e7ee521d3253f2468a"
+    },
+    {
+      "index": 14,
+      "file": "part_14.bin",
+      "size": 9500000,
+      "sha256": "5276c1d3a17b433e7f81a3c163d42e8ecd42ac101dc074c61831fbf50030c718"
+    },
+    {
+      "index": 15,
+      "file": "part_15.bin",
+      "size": 9500000,
+      "sha256": "a8049e742cc97e86a1c08c0d982c090c944fcb430046c19ce1c2f52bd4c85c1b"
+    },
+    {
+      "index": 16,
+      "file": "part_16.bin",
+      "size": 9500000,
+      "sha256": "15746eb83df225a17126ba7378678d52f88af63449cc37b086687a0de9e44fc6"
+    },
+    {
+      "index": 17,
+      "file": "part_17.bin",
+      "size": 9500000,
+      "sha256": "546ace1843b615f3d7ec73b8f7e6d9d18494beb60c010abf29e4e10199ea290c"
+    },
+    {
+      "index": 18,
+      "file": "part_18.bin",
+      "size": 9500000,
+      "sha256": "e314bf168d787a230cd89bdcb56c0f717ac3328e2d23e51d2685221710ce788f"
+    },
+    {
+      "index": 19,
+      "file": "part_19.bin",
+      "size": 8636628,
+      "sha256": "76679239751fa8ae87536ebc1c0d28d1111d20ea08391682297bfa81b5691a8b"
+    }
+  ]
+}

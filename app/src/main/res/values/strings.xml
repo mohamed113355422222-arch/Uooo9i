@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DO WhatsApp</string>
+    <string name="nav_updates">التحديثات</string>
+    <string name="nav_specs">تفاصيل الحزمة</string>
+    <string name="nav_channel">القناة الرسمية</string>
+    <string name="nav_support">تواصل المطور</string>
+    <string name="hero_subtitle">نسخة مبنية وموقّعة وجاهزة للتنزيل الكامل بحجم %1$s بهوية %2$s ومعرّف حزمة مستقل %3$s.</string>
+    <string name="action_download_apk">تحميل %1$s (%2$s)</string>
+    <string name="action_download_compact">تحميل APK (%1$s)</string>
+    <string name="action_save_ready">حفظ الملف المكتمل (%1$s)</string>
+    <string name="action_downloading">جاري التحميل والتحقق (%1$d%% · %2$s / %3$s)</string>
+    <string name="action_open_external">تنزيل في تبويب مستقل</string>
+    <string name="action_copy_sha">نسخ SHA-256</string>
+    <string name="action_copied_sha">تم نسخ SHA-256</string>
+    <string name="action_verify_local">فحص ملف APK محلي</string>
+    <string name="action_configure_server">رابط خادم التنزيل</string>
+    <string name="action_cancel_download">إلغاء التحميل</string>
+    <string name="verify_banner_title">تحميل مجزّأ وموثّق من داخل التطبيق (تجاوز مشكلة ملف الـ 10 KB)</string>
+    <string name="verify_banner_body">يعتمد زر التحميل الرئيسي على جلب الحزمة على هيئة 18 جزءاً عبر جلسة موثقة والتحقق من توقيع الملف (PK) وبصمة SHA-256 وحجمه الكامل قبل الحفظ، لتجنّب إعادة توجيه المتصفح إلى صفحة التحقق الصغيرة (10 KB).</string>
+    <string name="updates_section_title">أبرز التعديلات في هذا الإصدار</string>
+    <string name="specs_section_title">بيانات ملف APK النهائي</string>
+    <string name="footer_support">الدعم (\@ttaeo)</string>
+    <string name="footer_channel">القناة (KK_OD)</string>
+    <string name="error_retry_hint">جرب الضغط على «تنزيل في تبويب مستقل» أعلاه أو أدخل رابط خادم التنزيل أو افحص ملف APK محلياً.</string>
+</resources>
